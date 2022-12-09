@@ -1,1 +1,1 @@
-test
+!pip install pdfplumber
